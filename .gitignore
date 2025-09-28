@@ -1,0 +1,80 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Env files and secrets
+.env
+*.env
+.env.*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs & reports
+logs/
+*.log
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.cache/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+sdist/
+develop-eggs/
+downloads/
+*.egg
+.installed.cfg
+
+# Test / tooling
+.tox/
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# PyInstaller
+*.spec
+
+# Local data/artifacts
+db/*.db
+db/*.sqlite
+db/**/*.db
+db/**/*.sqlite
+*.ram
+*.sav
+*.state
+*.tmp
+*.bak
+
+# Project-specific
+backend/app/
+src/resources/
+src/imgs/
+src/icons/
+scripts/**/*.local.sh
+
+# ROMs and large binaries
+**/*.gb
+**/*.gbc
+**/*.gba
+resources/**/*.gb
+resources/**/*.gbc
+resources/**/*.gba
