@@ -65,7 +65,6 @@ db/**/*.sqlite
 *.bak
 
 # Project-specific
-backend/app/
 src/resources/
 src/imgs/
 src/icons/

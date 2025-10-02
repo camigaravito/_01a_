@@ -4,8 +4,7 @@ from typing import Optional
 from pyboy import PyBoy
 
 def make_pyboy(rom_path: str, scale: int = 2, window: str = "SDL2") -> PyBoy:
-    pb = PyBoy(rom_path, window=window, scale=scale)
-    return pb
+    return PyBoy(rom_path, window=window, scale=scale)
 
 def close_pyboy(pyboy: Optional[PyBoy]) -> None:
     if pyboy is not None:

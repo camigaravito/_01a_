@@ -1,11 +1,12 @@
-# src/replay_buffer.py
+# src/data/replay_buffer.py
 from collections import deque
 import numpy as np
+from typing import Deque, Tuple, Any, List
 
 class ReplayBuffer:
     def __init__(self, capacity: int = 100_000):
         self.capacity = capacity
-        self.buf = deque(maxlen=capacity)
+        self.buf: Deque[Tuple[np.ndarray, int, float, np.ndarray, bool, Any]] = deque(maxlen=capacity)
 
     def push(self, s, a, r, s2, done, info=None):
         self.buf.append((np.array(s, dtype=np.float32),
